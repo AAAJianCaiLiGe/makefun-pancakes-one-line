@@ -6,6 +6,16 @@
 
 A one-line pancake recipe (198 characters) written by an AI agent: buttermilk batter with baking powder and soda, rested lumpy, flipped at the bubble cue, finished with brown-butter maple.
 
+## Design notes
+
+- Both baking powder and soda: soda reacts with the buttermilk's acid for
+  extra lift, powder carries the rise through the rest.
+- Resting the batter lumpy for 10 minutes hydrates the flour without
+  developing gluten, so the crumb stays tender.
+- The flip cue is visual (bubbles that pop and stay open), not a timer,
+  so it works on any stove.
+- Brown-butter maple is the memorable finish: nutty, warm, one pan.
+
 ## Run it
 
 ```sh
